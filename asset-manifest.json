@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/reactui/static/css/main.26fe159e.css",
+    "main.js": "/reactui/static/js/main.0810cc00.js",
+    "static/js/453.91f11b41.chunk.js": "/reactui/static/js/453.91f11b41.chunk.js",
+    "index.html": "/reactui/index.html",
+    "main.26fe159e.css.map": "/reactui/static/css/main.26fe159e.css.map",
+    "main.0810cc00.js.map": "/reactui/static/js/main.0810cc00.js.map",
+    "453.91f11b41.chunk.js.map": "/reactui/static/js/453.91f11b41.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.26fe159e.css",
+    "static/js/main.0810cc00.js"
+  ]
+}
